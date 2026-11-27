@@ -1,32 +1,28 @@
-# Ovia Inc — Studio & Lab
+# OVIA Inc Studio Lab
 
-We are Ovia Inc, a studio and lab working in context engineering, AI agent systems, and virtual production — internationally, in English, French, and Spanish.
+Designed in the Studio. Proven in the Lab.
 
-Our practice: durable authority in AI operations. We design the systems around models — the context, memory, tooling, and review loops that decide whether an agent deployment works in production or only in a demo — and we build media with the same engineering discipline.
+AI operations and context engineering, managed end to end. The front desk, the follow up, the alerts, the presence and the underpinnings, run as one measured operation. Agents, machine learning and products, specified in writing, tested before launch, measured in production.
+
+Anyone. Any domain. Premium by design.
 
 ## What lives here
 
-This organization holds our own projects beside a curated collection of forks — the open-source shelf the studio evaluates and builds with. Every fork carries an Ovia section at the top of its README: what the project is, why it sits in the collection, and full credit to its upstream.
+Working systems from the studio and the lab, beside the free tools offered as a front door to the practice. Every own repository states what the tool does, what the tool costs, and where the managed service begins.
 
-**The shelves:**
-
-- **Agents & harnesses** — agent runtimes, orchestration, and skills: LangGraph, agency-agents, agents-cli, Antigravity, ECC, superpowers
-- **Voice** — realtime voice-agent frameworks: LiveKit Agents, Pipecat
-- **Memory & context** — persistent agent memory and shared context layers: Mem0, Letta, Memorilla, Trail Code
-- **Models & infrastructure** — local runtimes and model tooling: Ollama, airllm, MiniCPM-V
-- **Production** — virtual production and code-first media: cinecode, OpenMontage
-- **Security & data** — security tooling, business intelligence, and data workflows: our own data-science, machine-learning-engineering, and artificial-intelligence repositories
-
-## Our own repositories
-
-- [ai-services](https://github.com/Oviainc/ai-services) — the main site: services, seasonal menus, merchandise, and the OVIA Magazine
-- [thewebsite](https://github.com/Oviainc/thewebsite) — the supplemental site
-- [token_reducer](https://github.com/Oviainc/token_reducer) — token-reduction utilities for context budgets
-- [differential-calculator](https://github.com/Oviainc/differential-calculator) — mortgage prepayment penalty calculation (three months' interest and IRD)
+Showcase, pinned in this order:
+- ai-services - the main site: services, menus, merchandise, and the OVIA Magazine
+- audit-factory - website audit engine and outreach packets, staged drafts only
+- quote-invoice-chase - trilingual quote, invoice and payment reminder kit for service businesses, local first, no account
+- appointment-reminder-composer - trilingual appointment reminders with per client history, local first, no account
+- agent-harness - local agent harness with audit logged actions, inside one owner chosen folder
+- some-sleep-analysis - Nemuno, web based snore recording and sleep analysis, local only, no cloud
 
 ## Elsewhere
 
 - Main site: https://oviainc.github.io/ai-services/
-- The Magazine: quarterly, one issue at a time — linked from the main site
+- Magazine: quarterly, one issue at a time, linked from the main site
+- LinkedIn: https://www.linkedin.com/company/ovia-inc-studio-labs/
+- Hugging Face: link added the moment the org verifies, same master block in the org card
 
 #toyoursatisfaction
