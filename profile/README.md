@@ -8,6 +8,8 @@ AI operations and context engineering, managed end to end. The front desk, the f
 
 Anyone. Any domain. Premium by design.
 
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+
 ## What lives here
 
 Working systems from the studio and the lab, beside the free tools offered as a front door to the practice. Every own repository states what the tool does, what the tool costs, and where the managed service begins.
@@ -25,6 +27,6 @@ Showcase, pinned in this order:
 - Main site: https://oviainc.github.io/ai-services/
 - Magazine: quarterly, one issue at a time, linked from the main site
 - LinkedIn: https://www.linkedin.com/company/ovia-inc-studio-labs/
-- Hugging Face: link added the moment the org verifies, same master block in the org card
+- Hugging Face: https://huggingface.co/Oviainc
 
 #toyoursatisfaction
