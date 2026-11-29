@@ -16,7 +16,7 @@ Working systems from the studio and the lab, beside the free tools offered as a 
 
 Showcase, pinned in this order:
 - ai-services - the main site: services, menus, merchandise, and the OVIA Magazine
-- audit-factory - website audit engine and outreach packets, staged drafts only
+- audit-factory - website review engine and outreach packets, staged drafts only
 - quote-invoice-chase - trilingual quote, invoice and payment reminder kit for service businesses, local first, no account
 - appointment-reminder-composer - trilingual appointment reminders with per client history, local first, no account
 - agent-harness - local agent harness with audit logged actions, inside one owner chosen folder
