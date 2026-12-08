@@ -8,7 +8,7 @@ AI operations and context engineering, managed end to end. The front desk, the f
 
 Anyone. Any domain. Premium by design.
 
-OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
 
 ## What lives here
 
